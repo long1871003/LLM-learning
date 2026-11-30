@@ -1,0 +1,20 @@
+# gitignore 最小集（LLM-learning）
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# 数据与模型权重：太大，不入库
+data/*
+!data/.gitkeep
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# 训练日志/临时产物（需要留档的自己挪进 notes/）
+runs/
+wandb/
+*.log
