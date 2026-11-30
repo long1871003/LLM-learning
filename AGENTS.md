@@ -65,10 +65,11 @@
 - 平时关卡不归档，留在 `p*/` 目录，文件名 = 关卡号（如 `p0_pytorch_basics/L1_tensor_basics.py`）。
 - 每关结束更新 README 日志（日期 / 关卡 / 一句话收获 / XP / 徽章）。
 - 用户对某概念理解纠正 / 加深时，随时更新对应笔记。
+- **收工自动提交**：每次收工时，助手执行 `git add -A && git commit -m "<关卡号> <任务名>" && git push`（例如 `P0-L2 Tensor 基础`）。提交前先确认 `git status` 里只有本次学习相关文件（`.venv`、`data/*`、权重、日志已在 `.gitignore` 排除）。若用户说「先别提交」，则跳过本次。
 
 # 练习记录（日期）
 
 > 每次收工追加当天日期与内容。
 
 - 11-29 Mac 环境打通（Python 3.12 + torch 2.2.2 CPU），PLAN 初稿
-- 11-30 学习计划重构：改为关卡制 + 奖励系统 + 等级徽章，新增 AGENTS.md
+- 11-30 学习计划重构：改为关卡制 + 奖励系统 + 等级徽章，新增 AGENTS.md；建 GitHub 仓库 https://github.com/long1871003/LLM-learning 并约定收工自动提交
