@@ -34,10 +34,13 @@
 
 - 学习路线已定稿（见 PLAN.md）：**6 个阶段 P0~P5**，每阶段拆成若干「关卡（L）」，每个关卡 = 1 晚量。
 - 进度状态：**P0 进行中**。已完成 T0.1（Mac 环境：Python 3.12 + torch 2.2.2 CPU，`setup/README.md`，自检脚本 `p0_pytorch_basics/check_env.py` 可跑）。
-- 起点等级：Lv.1 学徒（总分 100）。已点亮徽章：🔧 搭好工位。
-- 下一次开工从这里续接：**P0-L2「Tensor 基础」**（★ 自己写，Mac 1 晚搞定）；周末空档再做 P0-L3「拯救者 CUDA 环境」。
+- **P0-L3「Tensor 基础」上半已完成（12-02）**：`p0_pytorch_basics/L3_tensor.py`，产出为「括号维度 / shape 读法 / reshape 守恒 / dtype 提升」，费曼 3 句话通过。
+- 起点等级：Lv.1 学徒（总分 200）。已点亮徽章：🔧 搭好工位。
+- 下一次开工从这里续接：**P0-L3 下半**（REPL 逐行带教：view vs reshape 报错区别 → transpose 与连续性 → 广播 → matmul → sum/mean + 速答 5 题）；之后再进 P0-L4「nn.Linear」。P0-L2「拯救者 CUDA 环境」留到周末空档做。
 
 # 学习者画像
+
+> ⚠️ 12-02 修正：原 PLAN 里「PyTorch 零基础」低估了落差 —— 用户**在深度学习概念上是零基础**，第一次见到 "Tensor / shape / dtype" 时完全没有类比物。教学方式改为：**一次只讲一个概念，讲一句就让用户在 REPL 里敲一行、看输出、说结论**；不布置「自己设计代码」的作业；术语一律先翻译成「格子 / 排 / 一堆」这类日常说法再出现。
 
 - Python：扎实（函数、class、pygame 精灵、多文件拆分），**面向对象不用教**。
 - PyTorch：零基础（环境已装好）。
@@ -73,3 +76,4 @@
 
 - 11-29 Mac 环境打通（Python 3.12 + torch 2.2.2 CPU），PLAN 初稿
 - 11-30 学习计划重构：改为关卡制 + 奖励系统 + 等级徽章，新增 AGENTS.md；建 GitHub 仓库 https://github.com/long1871003/LLM-learning 并约定收工自动提交
+- 12-02 P0-L3 上半：Tensor 零基础起步，REPL 逐行带教，通过 shape / reshape / dtype 三个实验；产出 `L3_tensor.py`，费曼 ✓
